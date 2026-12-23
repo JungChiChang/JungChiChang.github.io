@@ -51,6 +51,7 @@ h1 span{display:block;font-size:.55em;font-weight:500;letter-spacing:0;margin-to
 .lab text{font-size:17px;font-weight:500;fill:currentColor}
 .axis{--art:light-dark(var(--ar),#a8d2ee)}
 
+.art img{width:100%;height:auto;max-height:min(740px,88vh);object-fit:contain;margin:auto}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:24px clamp(24px,5vw,72px)}
 .about p{max-width:40em}.about p+p{margin-top:1em}
 .research{padding-top:0}.lead.sm{font-size:19px;margin-top:16px}.fam{border-top:1px solid var(--line)}.fam .lead{margin:0}.more2{font-weight:600;font-size:19px;margin-top:16px}
