@@ -111,7 +111,18 @@ canvas,.cards,.sheets{-webkit-user-select:none;user-select:none;-webkit-touch-ca
 #pal{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;align-items:center;width:max-content;max-width:calc(100vw - 20px);background:#fff;color:#1b2530;border:1px solid #b9c4cd;border-radius:8px;padding:8px 12px;box-shadow:0 4px 18px rgba(20,40,60,.22);font-size:15px}
 #pal span{font-weight:600}#pal button{color:#1b2530;font-size:15px;min-height:40px;padding:0 10px;border:1.5px solid transparent;display:flex;align-items:center;gap:7px}#pal button[aria-pressed=true]{border-color:#1b2530}
 #pal i{width:20px;height:20px;border-radius:50%;border:1px solid #8795a1}.s-sky{background:#cfe6f2}.s-white{background:#fff}.s-sage{background:#d9e6d6}.s-lilac{background:#e4def4}.s-navy{background:#17344f}
-@media(max-width:820px){.research article{gap:28px}.papers ul{grid-template-columns:minmax(0,1fr)}.about,.news{grid-template-columns:minmax(0,1fr)}.yr,.cv .yr{grid-template-columns:minmax(0,1fr);padding:32px 0}}
-@media(max-width:640px){.hero,.research article{grid-template-columns:minmax(0,1fr)}.id{align-items:center;gap:18px}.top nav{gap:0 14px;font-size:16px}.top{gap:0}.icons{gap:4px 16px;padding-right:130px}.icons svg{height:23px}.lang{position:absolute;right:54px;top:20px}#theme{position:absolute;right:14px;top:13px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.cards h3{font-size:17px}#pal span{display:none}#pal button{padding:0 6px;font-size:14px}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:16px}}
+.sel ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,4vw,56px);margin-top:28px}
+.sel li{display:grid;grid-template-columns:clamp(112px,12vw,160px) minmax(0,1fr);gap:20px;align-items:start}
+.th{width:100%;height:auto;border-radius:4px}
+.sel h3{font-size:17px;line-height:1.4;font-weight:600;text-wrap:pretty}.sel p{margin:8px 0 6px;font-size:16px;line-height:1.55;text-wrap:pretty}:lang(zh-Hant) .sel p{line-height:1.7}.src{color:var(--soft);font-size:15px}
+.tools{padding-block:0 28px}.tools h2{padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.find{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:24px;font-size:16px}
+#q{font:inherit;color:inherit;background:transparent;border:1.5px solid var(--soft);border-radius:4px;padding:9px 12px;width:min(100%,22em)}#q::placeholder{color:var(--soft);opacity:1}#q:focus-visible,#fa:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.ck{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}#fa{width:20px;height:20px;accent-color:var(--rose);margin:0}
+.tools .filter{margin-top:14px}.tools .filter button span{opacity:.75;font-weight:400;margin-left:3px}
+.tools .filter button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#count{color:var(--soft)}
+@media(max-width:820px){.research article{gap:28px}.papers ul,.sel ul{grid-template-columns:minmax(0,1fr)}.about,.news{grid-template-columns:minmax(0,1fr)}.yr,.cv .yr{grid-template-columns:minmax(0,1fr);padding:32px 0}}
+@media(max-width:640px){.sel li{grid-template-columns:88px minmax(0,1fr);gap:14px}.hero,.research article{grid-template-columns:minmax(0,1fr)}.id{align-items:center;gap:18px}.top nav{gap:0 14px;font-size:16px}.top{gap:0}.icons{gap:4px 16px;padding-right:130px}.icons svg{height:23px}.lang{position:absolute;right:54px;top:20px}#theme{position:absolute;right:14px;top:13px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.cards h3{font-size:17px}#pal span{display:none}#pal button{padding:0 6px;font-size:14px}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media print{#pages,.cards canvas,#pal{display:none!important}.top nav,.foot,.filter{display:none}.band{padding:12px 0}.head,.top{background:none}.yr{padding:14px 0;break-inside:auto}a{color:inherit;text-decoration:none}}
+@media print{#pages,.cards canvas,#pal{display:none!important}.top nav,.foot,.tools{display:none}.band{padding:12px 0}.head,.top{background:none}.yr{padding:14px 0;break-inside:auto}a{color:inherit;text-decoration:none}}
